@@ -1,0 +1,12 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "revpro2134124"
+main = "src/worker.jsx"
+compatibility_date = "2024-07-24"
+compatibility_flags = ["nodejs_compat"]
+
+kv_namespaces = [
+  { binding = "SUBLINK_KV", id = "0d138998d3484df5b1c146f4561a25c0" }
+]
+
+[assets]
+directory = "./public"
